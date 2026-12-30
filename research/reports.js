@@ -28,7 +28,7 @@ const MY_REPORTS = [
   {"type": "Deep", "date": "2026-12-25", "title": "堤維西（1522）現價已經算進一部分復甦，先等本業跟上", "tickers": ["1522"], "href": "research/1522/2026-12-25-deep.html"},
   {"type": "Deep", "date": "2026-12-25", "title": "和大（1536）扣債後算不出正值，現價要求的獲利率高於五年最佳", "tickers": ["1536"], "href": "research/1536/2026-12-25-deep.html"},
   {"type": "Deep", "date": "2026-12-25", "title": "直得（1597）：每月要交付 2.12 億元，才撐得住 124 元", "tickers": ["1597"], "href": "research/1597/2026-12-25-deep.html"},
-  {"type": "Deep", "date": "2026-12-25", "title": "寶齡富錦（1760）｜美國權利金腰斬而股價仍處同業兩倍倍數，現價 53.10 元不碰", "tickers": ["1760"], "href": "research/1760/2026-12-25-deep.html"},
+  {"type": "Deep", "date": "2026-12-25", "title": "寶齡富錦（1760）｜美國權利金腰斬，現價 53.10 元不碰", "tickers": ["1760"], "href": "research/1760/2026-12-25-deep.html"},
   {"type": "Deep", "date": "2026-12-25", "title": "美時（1795）：併購美國 Alvogen 後營收大增，高負債與利息仍壓著獲利", "tickers": ["1795"], "href": "research/1795/2026-12-25-deep.html"},
   {"type": "Deep", "date": "2026-12-25", "title": "為升第三季獲利靠處分收益，本業還撐不起股價", "tickers": ["2231"], "href": "research/2231/2026-12-25-deep.html"},
   {"type": "Deep", "date": "2026-12-25", "title": "智邦（2345）｜交換器拉動七成增量，1,590 元先等", "tickers": ["2345"], "href": "research/2345/2026-12-25-deep.html"},
